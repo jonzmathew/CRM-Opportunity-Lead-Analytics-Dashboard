@@ -86,7 +86,9 @@ CRM-Sales-Analytics-Dashboard/
 └── README.md  
 
 ## 📸 Dashboard Preview  
-*(Add your dashboard screenshots here)*  
+<img width="1326" height="744" alt="Screenshot 2026-04-29 135826" src="https://github.com/user-attachments/assets/3a3346f4-e47d-4c52-bd77-8cb1cd75235c" />
+<img width="1654" height="845" alt="Screenshot 2026-04-29 140414" src="https://github.com/user-attachments/assets/ab24ca98-76a1-4050-b25e-b7764aecfe97" />
+ 
 
 ## 🧠 Business Impact  
 ✔ Improved visibility into sales performance and lead conversion metrics  
